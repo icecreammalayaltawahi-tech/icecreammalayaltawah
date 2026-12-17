@@ -36,8 +36,8 @@
     --shadow-lg: 0 30px 70px rgba(var(--ink-rgb), .16);
     --radius: 22px;
     --font-body: "Cairo", "Tajawal", "Alexandria", "Readex Pro", "Segoe UI", sans-serif;
-    --font-display: "Baloo Bhaijaan 2", "Cairo", "Tajawal", "Alexandria", "Readex Pro", sans-serif;
-    --font-brand: "Baloo Bhaijaan 2", "Cairo", "Tajawal", sans-serif;
+    --font-display: "Cairo", "Baloo Bhaijaan 2", "Tajawal", "Alexandria", "Readex Pro", sans-serif;
+    --font-brand: "Cairo", "Baloo Bhaijaan 2", "Tajawal", sans-serif;
 }
 
 /* --------------------------------------------------------------------------

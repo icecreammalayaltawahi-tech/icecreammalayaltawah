@@ -31,7 +31,7 @@
     <link rel="apple-touch-icon" href="../assets/img/logo-mark-transparent.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@300;400;500;600;700&family=Baloo+Bhaijaan+2:wght@500;600;700;800&family=Cairo:wght@300;400;500;600;700;800;900&family=Readex+Pro:wght@300;400;500;600;700&family=Tajawal:wght@300;400;500;700;800;900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Baloo+Bhaijaan+2:wght@600;700;800&family=Cairo:wght@400;600;700;800&family=Tajawal:wght@400;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="../assets/css/all.min.css?v=1636263044">
     <link rel="stylesheet" href="../assets/bootstrap/css/bootstrap.min.css?v=1636263044">
     <link rel="stylesheet" href="../assets/css/owl.carousel.css?v=1793729917">
@@ -390,7 +390,7 @@
                     <div class="contact-form-wrap">
                         <span class="section-kicker">أرسل رسالة</span>
                         <h2>كيف يمكننا مساعدتك؟</h2>
-                        <p class="form-note">للطلبات الكبيرة والمناسبات، اذكر التاريخ والكمية التقريبية وسنعاود التواصل معك.</p>
+                        <p class="form-note">اكتب استفسارك وسيُفتح واتساب برسالتك جاهزة للإرسال مباشرة.</p>
 
                         
                         
@@ -404,20 +404,14 @@
                                 </div>
                                 <div class="col-md-6">
                                     <div class="form-group">
-                                        <label for="email">البريد الإلكتروني <span>*</span></label>
-                                        <input type="email" id="email" name="email" value="" placeholder="you@example.com" required>
-                                    </div>
-                                </div>
-                                <div class="col-md-6">
-                                    <div class="form-group">
                                         <label for="phone">رقم الجوال</label>
-                                        <input type="text" id="phone" name="phone" value="" placeholder="05xxxxxxxx">
+                                        <input type="text" id="phone" name="phone" value="" placeholder="05xxxxxxxx" inputmode="tel">
                                     </div>
                                 </div>
-                                <div class="col-md-6">
+                                <div class="col-12">
                                     <div class="form-group">
-                                        <label for="subject">الموضوع <span>*</span></label>
-                                        <input type="text" id="subject" name="subject" value="" placeholder="استفسار، طلب مناسبة..." required>
+                                        <label for="subject">الموضوع</label>
+                                        <input type="text" id="subject" name="subject" value="" placeholder="استفسار، طلب مناسبة، توصيل...">
                                     </div>
                                 </div>
                                 <div class="col-12">
@@ -427,40 +421,7 @@
                                     </div>
                                 </div>
                                 <div class="col-12">
-                                    <div class="captcha-box">
-    <div class="captcha-prompt">
-        <i class="fas fa-shield-alt"></i>
-        <span>تحقق سريع: اختر نكهة <b>مانجو</b></span>
-    </div>
-
-    <div class="captcha-options">
-                    <label class="captcha-option">
-                <input type="radio" name="captcha" value="lotus" required>
-                <span class="captcha-chip">
-                    <span class="captcha-emoji" aria-hidden="true">🍪</span>
-                    لوتس
-                </span>
-            </label>
-                    <label class="captcha-option">
-                <input type="radio" name="captcha" value="lemon" required>
-                <span class="captcha-chip">
-                    <span class="captcha-emoji" aria-hidden="true">🍋</span>
-                    ليمون
-                </span>
-            </label>
-                    <label class="captcha-option">
-                <input type="radio" name="captcha" value="mango" required>
-                <span class="captcha-chip">
-                    <span class="captcha-emoji" aria-hidden="true">🥭</span>
-                    مانجو
-                </span>
-            </label>
-            </div>
-
-    </div>
-                                </div>
-                                <div class="col-12">
-                                    <button type="submit" class="boxed-btn">أرسل الرسالة <i class="fas fa-paper-plane"></i></button>
+                                    <button type="submit" class="boxed-btn"><i class="fab fa-whatsapp"></i> أرسل عبر واتساب</button>
                                 </div>
                             </div>
                         </form>
@@ -480,7 +441,13 @@
                                 </a>
                                                     </div>
                                                     <div class="contact-map">
-                                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d7695.162002564833!2d44.193926453590386!3d15.344989120354537!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1603db71be8917c3%3A0xf407edc746f01233!2z2KfZitiz2YPYsdmK2YUg2YXZhNin2Yog2KfZhNiq2YjYp9mH2Yo!5e0!3m2!1sar!2s!4v1793799289145!5m2!1sar!2s" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+                                <div class="map-placeholder">
+                                    <i class="fas fa-map-marker-alt" aria-hidden="true"></i>
+                                    <p>صنعاء شارع هايل، أمام محطة الوحدة</p>
+                                    <a href="https://www.google.com/maps/search/?api=1&amp;query=15.344989,44.193926" target="_blank" rel="noopener noreferrer">
+                                        افتح الموقع في خرائط جوجل <i class="fas fa-external-link-alt" aria-hidden="true"></i>
+                                    </a>
+                                </div>
                                 
                             </div>
                                             </div>

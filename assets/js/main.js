@@ -362,8 +362,9 @@
     });
 
 
-    jQuery(window).on("load",function(){
-        jQuery(".loader").fadeOut(1000);
+    // إخفاء شاشة التحميل فور جاهزية الصفحة بدل انتظار تحميل كل الأصول والصور
+    jQuery(function(){
+        window.setTimeout(function(){ jQuery(".loader").fadeOut(600); }, 300);
     });
 
 

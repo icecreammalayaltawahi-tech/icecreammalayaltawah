@@ -104,16 +104,23 @@
 
             var data = new FormData(form);
             var lines = [
-                "رسالة جديدة من موقع " + (config.name || ""),
+                "استفسار جديد من موقع " + (config.name || ""),
                 "",
                 "الاسم: " + (data.get("name") || ""),
-                "البريد الإلكتروني: " + (data.get("email") || ""),
-                "رقم الهاتف: " + (data.get("phone") || "غير مذكور"),
-                "الموضوع: " + (data.get("subject") || ""),
+                "رقم الجوال: " + (data.get("phone") || "غير مذكور"),
+                "الموضوع: " + (data.get("subject") || "استفسار عام"),
                 "",
-                "نص الرسالة:",
                 String(data.get("message") || "")
             ];
+
+            var whatsapp = String(config.whatsapp || "").replace(/\D/g, "");
+            if (whatsapp) {
+                var waHref = "https://wa.me/" + whatsapp + "?text=" + encodeURIComponent(lines.join("\n"));
+                window.open(waHref, "_blank", "noopener");
+                showAlert(wrap, "success", "تم فتح واتساب ورسالتك جاهزة للإرسال.");
+                form.reset();
+                return;
+            }
 
             var subject = "رسالة من الموقع: " + (data.get("subject") || "");
             if (openMail(subject, lines.join("\n"))) {
@@ -124,7 +131,7 @@
                 );
                 form.reset();
             } else {
-                showAlert(wrap, "error", "لا يوجد بريد إلكتروني مضبوط للموقع. راسلنا عبر واتساب.");
+                showAlert(wrap, "error", "تعذر فتح واتساب أو البريد. راسلنا مباشرة على " + (config.phone || ""));
             }
         });
     }

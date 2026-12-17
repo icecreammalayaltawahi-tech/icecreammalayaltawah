@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="تساهيل">
+  <rect width="64" height="64" rx="16" fill="#0f9d58"/>
+  <path d="M14 42c8-14 15-21 21-21 5 0 4 5 1 9-4 6-10 9-16 9h-6z" fill="#ffffff" opacity=".18"/>
+  <text x="32" y="34" fill="#ffffff" font-family="Tahoma, Arial, sans-serif" font-size="21" font-weight="700" text-anchor="middle" dominant-baseline="central" direction="rtl">تس</text>
+</svg>

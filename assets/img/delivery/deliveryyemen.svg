@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="ديليفري يمن">
+  <rect width="64" height="64" rx="16" fill="#16a34a"/>
+  <path d="M13 42h38v5H13z" fill="#ffffff" opacity=".25"/>
+  <text x="32" y="32" fill="#ffffff" font-family="Tahoma, Arial, sans-serif" font-size="17" font-weight="700" text-anchor="middle" dominant-baseline="central" direction="rtl">يمن</text>
+</svg>

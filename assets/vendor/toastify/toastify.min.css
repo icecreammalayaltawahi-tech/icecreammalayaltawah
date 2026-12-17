@@ -1,0 +1,84 @@
+/*
+ * Toastify-compatible local build
+ * Lightweight drop-in used by the admin panel and the public site.
+ */
+.toastify-container {
+    position: fixed;
+    z-index: 999999;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    pointer-events: none;
+    max-width: min(420px, calc(100vw - 32px));
+}
+
+.toastify-container.toastify-top { top: 20px; }
+.toastify-container.toastify-bottom { bottom: 20px; }
+.toastify-container.toastify-left { left: 20px; align-items: flex-start; }
+.toastify-container.toastify-right { right: 20px; align-items: flex-end; }
+.toastify-container.toastify-center {
+    left: 50%;
+    transform: translateX(-50%);
+    align-items: center;
+}
+
+.toastify {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    min-width: 220px;
+    max-width: 100%;
+    padding: 13px 18px;
+    color: #fff;
+    font-size: 14px;
+    line-height: 1.7;
+    border-radius: 12px;
+    box-shadow: 0 14px 34px rgba(35, 22, 27, .22);
+    background: linear-gradient(to right, #2d6cdf, #4d8bf0);
+    pointer-events: auto;
+    opacity: 0;
+    transform: translateY(16px);
+    transition: opacity .3s ease, transform .3s ease;
+    cursor: pointer;
+    direction: rtl;
+    text-align: right;
+}
+
+.toastify-container.toastify-top .toastify { transform: translateY(-16px); }
+.toastify.on { opacity: 1; transform: translateY(0); }
+
+.toastify .toastify-close {
+    flex-shrink: 0;
+    width: 22px;
+    height: 22px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin-inline-start: auto;
+    border: 0;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, .18);
+    color: #fff;
+    font-size: 15px;
+    line-height: 1;
+    cursor: pointer;
+    transition: background .2s ease;
+}
+
+.toastify .toastify-close:hover { background: rgba(255, 255, 255, .32); }
+
+.toastify .toastify-avatar {
+    width: 28px;
+    height: 28px;
+    border-radius: 7px;
+    object-fit: cover;
+    flex-shrink: 0;
+}
+
+@media (max-width: 576px) {
+    .toastify-container { max-width: calc(100vw - 24px); }
+    .toastify-container.toastify-left { left: 12px; }
+    .toastify-container.toastify-right { right: 12px; }
+    .toastify { min-width: 0; width: 100%; font-size: 13px; }
+}

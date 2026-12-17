@@ -1,0 +1,146 @@
+/* =========================================================
+   ICE CREAM MALAY AL-TAWAHI — Flash notifications (CSS only)
+   No JavaScript: entry, progress bar and auto-dismiss are
+   driven entirely by CSS animations.
+   ========================================================= */
+
+.flash-stack {
+    position: fixed;
+    top: 22px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 9999;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    width: min(92vw, 440px);
+    pointer-events: none;
+}
+
+.flash {
+    position: relative;
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 14px 16px 17px;
+    border: 1px solid rgba(255, 255, 255, .22);
+    border-radius: 16px;
+    overflow: hidden;
+    color: #fff;
+    box-shadow: 0 20px 45px -18px rgba(45, 20, 32, .55), 0 6px 16px -10px rgba(45, 20, 32, .35);
+    animation:
+        flash-in .5s cubic-bezier(.19, 1, .22, 1) both,
+        flash-out .5s ease 6.2s forwards;
+    will-change: opacity, transform;
+}
+
+.flash--success {
+    background: linear-gradient(135deg, #1f9d63 0%, #37c47f 100%);
+}
+
+.flash--error {
+    background: linear-gradient(135deg, #15803d 0%, #22c55e 100%);
+}
+
+.flash--warning {
+    background: linear-gradient(135deg, #b47a2c 0%, #dda344 100%);
+}
+
+.flash--info {
+    background: linear-gradient(135deg, #2d6cdf 0%, #4d8bf0 100%);
+}
+
+.flash__icon {
+    flex: 0 0 auto;
+    display: grid;
+    place-items: center;
+    width: 34px;
+    height: 34px;
+    margin-top: 1px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, .2);
+    box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .25);
+    font-size: 15px;
+}
+
+.flash__text {
+    flex: 1 1 auto;
+    padding-top: 4px;
+    font-family: var(--font-body, 'Tajawal', 'Cairo', sans-serif);
+    font-size: .88rem;
+    font-weight: 600;
+    line-height: 1.75;
+    text-align: start;
+    overflow-wrap: anywhere;
+}
+
+.flash__timer {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    width: 100%;
+    height: 3px;
+    background: rgba(255, 255, 255, .62);
+    transform-origin: right center;
+    animation: flash-timer 6.2s linear forwards;
+}
+
+@keyframes flash-in {
+    from {
+        opacity: 0;
+        transform: translateY(-16px) scale(.97);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+@keyframes flash-out {
+    from {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+
+    to {
+        opacity: 0;
+        transform: translateY(-12px) scale(.98);
+    }
+}
+
+@keyframes flash-timer {
+    from {
+        transform: scaleX(1);
+    }
+
+    to {
+        transform: scaleX(0);
+    }
+}
+
+@media (max-width: 575.98px) {
+    .flash-stack {
+        top: 14px;
+        width: 94vw;
+    }
+
+    .flash {
+        padding: 12px 14px 15px;
+        border-radius: 14px;
+    }
+
+    .flash__text {
+        font-size: .84rem;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .flash {
+        animation: flash-out .3s ease 7s forwards;
+    }
+
+    .flash__timer {
+        display: none;
+    }
+}

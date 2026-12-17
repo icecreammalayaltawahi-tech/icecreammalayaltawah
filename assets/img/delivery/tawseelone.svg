@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="توصيل ون">
+  <rect width="64" height="64" rx="16" fill="#e8542e"/>
+  <path d="M14 43c8-13 15-20 21-20 5 0 4 5 1 9-4 6-10 9-16 9h-6z" fill="#ffffff" opacity=".2"/>
+  <text x="32" y="33" fill="#ffffff" font-family="Tahoma, Arial, sans-serif" font-size="18" font-weight="700" text-anchor="middle" dominant-baseline="central" direction="rtl">ون</text>
+</svg>

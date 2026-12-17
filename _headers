@@ -1,0 +1,15 @@
+/assets/js/site-config.js
+    Cache-Control: no-cache
+
+/assets/js/site-static.js
+    Cache-Control: no-cache
+
+/assets/*
+    Cache-Control: public, max-age=31536000
+
+/storage/*
+    Cache-Control: public, max-age=31536000
+
+/*
+    X-Content-Type-Options: nosniff
+    Referrer-Policy: strict-origin-when-cross-origin

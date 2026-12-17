@@ -1,0 +1,59 @@
+/* Static export helpers (forms and menu search) */
+.footer-newsletter-note {
+    display: block;
+    margin-top: 12px;
+    color: #f6e7cf;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.static-toast {
+    position: fixed;
+    z-index: 9999;
+    inset-inline: 20px;
+    bottom: 24px;
+    max-width: 480px;
+    margin-inline: auto;
+    padding: 14px 22px;
+    border-radius: 14px;
+    background: #2e1f17;
+    color: #fff8ef;
+    box-shadow: 0 16px 40px rgba(0, 0, 0, .28);
+    font-size: 14px;
+    line-height: 1.7;
+    text-align: center;
+    opacity: 0;
+    pointer-events: none;
+    transform: translateY(18px);
+    transition: opacity .25s ease, transform .25s ease;
+}
+
+.static-toast.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.footer-newsletter-note a {
+    color: #ffd28a;
+    text-decoration: underline;
+}
+
+.menu-search-empty .empty-state {
+    margin-top: 10px;
+}
+
+.menu-search-empty .empty-state .boxed-btn {
+    margin-top: 14px;
+}
+
+.site-alert a {
+    color: inherit;
+    text-decoration: underline;
+}
+
+.captcha-error {
+    display: block;
+    margin-top: 8px;
+    color: #d9534f;
+    font-size: 14px;
+}

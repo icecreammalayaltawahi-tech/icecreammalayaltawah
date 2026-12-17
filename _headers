@@ -4,6 +4,12 @@
 /assets/js/site-static.js
     Cache-Control: no-cache
 
+/assets/css/*
+    Cache-Control: no-cache
+
+/assets/js/*
+    Cache-Control: no-cache
+
 /assets/*
     Cache-Control: public, max-age=31536000
 

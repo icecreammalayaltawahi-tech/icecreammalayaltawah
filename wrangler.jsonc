@@ -1,0 +1,9 @@
+// إعدادات نشر الموقع الثابت على Cloudflare Workers
+{
+  "name": "aged-night-fb1a",
+  "compatibility_date": "2026-12-17",
+  "assets": {
+    "directory": ".",
+    "not_found_handling": "404-page"
+  }
+}

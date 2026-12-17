@@ -70,3 +70,7 @@
     background: linear-gradient(135deg, #1fbf5b, #0f7a6d) !important;
     color: #ffffff !important;
 }
+
+.boxed-btn.whatsapp-btn i[class*="fa-whatsapp"] {
+    color: #ffffff !important;
+}

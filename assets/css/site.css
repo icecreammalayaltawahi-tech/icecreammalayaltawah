@@ -6506,6 +6506,25 @@ a[href*="wa.me"].bordered-btn:focus,
     border-color: #25d366;
 }
 
+/* زر واتساب في صندوق المساعدة: أخضر دائماً مع أيقونة بيضاء */
+.faq-help-actions a[href*="wa.me"] {
+    color: #fff;
+    background: #25d366;
+    border-color: #25d366;
+}
+
+.faq-help-actions a[href*="wa.me"]:hover,
+.faq-help-actions a[href*="wa.me"]:active,
+.faq-help-actions a[href*="wa.me"]:focus {
+    color: #fff;
+    background: #1ebc5c;
+    border-color: #1ebc5c;
+}
+
+.faq-help-actions a[href*="wa.me"] i[class*="fa-whatsapp"] {
+    color: #fff !important;
+}
+
 /* ==========================================================================
    Gallery strip / banner slider (لقطات شهية)
    ≤ 6 images: static equal-size grid. > 6 images: Owl slider, 4 per view

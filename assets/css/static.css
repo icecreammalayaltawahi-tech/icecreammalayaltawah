@@ -58,46 +58,15 @@
     font-size: 14px;
 }
 
-/* بديل الخريطة الثقيلة: بطاقة خفيفة برابط خرائط جوجل */
-.map-placeholder {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    gap: 10px;
-    min-height: 220px;
-    padding: 28px 20px;
-    border: 1px dashed #d8c6b2;
-    border-radius: 16px;
-    background: #fbf6ee;
-    text-align: center;
+/* زر واتساب الأخضر */
+.boxed-btn.whatsapp-btn {
+    background: linear-gradient(135deg, #25d366, #128c7e) !important;
+    color: #ffffff !important;
+    box-shadow: 0 14px 30px -10px rgba(18, 140, 126, .45) !important;
 }
 
-.map-placeholder i.fa-map-marker-alt {
-    font-size: 30px;
-    color: #7d5a3f;
-}
-
-.map-placeholder p {
-    margin: 0;
-    color: #4b3d31;
-    font-size: 15px;
-}
-
-.map-placeholder a {
-    display: inline-flex;
-    align-items: center;
-    gap: 8px;
-    padding: 10px 22px;
-    border-radius: 999px;
-    background: linear-gradient(135deg, #8a6247, #5d3d27);
-    color: #fff7ec;
-    font-size: 14px;
-    text-decoration: none;
-    transition: transform .2s ease, box-shadow .2s ease;
-}
-
-.map-placeholder a:hover {
-    transform: translateY(-1px);
-    box-shadow: 0 10px 22px -10px rgba(78, 52, 34, .45);
+.boxed-btn.whatsapp-btn:hover,
+.boxed-btn.whatsapp-btn:active {
+    background: linear-gradient(135deg, #1fbf5b, #0f7a6d) !important;
+    color: #ffffff !important;
 }

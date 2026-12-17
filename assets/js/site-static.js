@@ -107,7 +107,6 @@
                 "استفسار جديد من موقع " + (config.name || ""),
                 "",
                 "الاسم: " + (data.get("name") || ""),
-                "رقم الجوال: " + (data.get("phone") || "غير مذكور"),
                 "الموضوع: " + (data.get("subject") || "استفسار عام"),
                 "",
                 String(data.get("message") || "")
